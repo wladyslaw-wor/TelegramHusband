@@ -1,0 +1,16 @@
+# Скопируйте этот файл в .env и заполните своими значениями
+
+# Telegram Bot Token (получите у @BotFather)
+TELEGRAM_TOKEN=your_telegram_bot_token_here
+
+# Часовой пояс (по умолчанию: Asia/Yerevan)
+TZ=Asia/Yerevan
+
+# Время отправки по умолчанию (часы: 0-23)
+DEFAULT_HOUR=9
+
+# Время отправки по умолчанию (минуты: 0-59)
+DEFAULT_MINUTE=0
+
+# Путь к файлу с учетными данными Google (опционально)
+GOOGLE_CREDENTIALS_FILE=credentials.json
